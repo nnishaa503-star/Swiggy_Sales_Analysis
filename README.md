@@ -18,6 +18,7 @@ This project analyzes Swiggy order data to understand sales performance, city-wi
 - Pandas
 - NumPy
 - Matplotlib
+- Plotly
 - Jupyter Notebook
 - Microsoft Excel
 
